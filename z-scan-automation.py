@@ -1,7 +1,7 @@
 import pyvisa
 from ThorlabsPM100 import ThorlabsPM100
-from kamal_motion import Units
-from kamal_motion.ascii import Connection
+from zaber_motion import Units
+from zaber_motion.ascii import Connection
 import time
 import matplotlib.pyplot as plt
 import pandas as pd
